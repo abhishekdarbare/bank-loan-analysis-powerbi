@@ -73,5 +73,14 @@ The dataset contains borrower-level loan records including:
 ---
 
 ## 📷 Dashboard Preview
-(Add screenshots below after uploading images)
+## 📷 Dashboard Preview
+
+### Summary Dashboard
+![Summary](summary_dashboard.png)
+
+### Overview Dashboard
+![Overview](overview_dashboard.png)
+
+### Details Dashboard
+![Details](details_dashboard.png)
 
